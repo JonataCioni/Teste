@@ -1,0 +1,18 @@
+﻿using Ambev.DeveloperEvaluation.Domain.Entities;
+
+namespace Ambev.DeveloperEvaluation.Domain.Events;
+
+/// <summary>
+/// Domain event raised when a sale item is cancelled.
+/// </summary>
+public class ItemCancelledEvent
+{
+    public Sale Sale { get; }
+    public Guid ItemId { get; }
+
+    public ItemCancelledEvent(Sale sale, Guid itemId)
+    {
+        Sale = sale;
+        ItemId = itemId;
+    }
+}
